@@ -19,10 +19,12 @@ AlertWork lets users select part of a web page, define what to watch for, and re
 - A guided rule builder for choosing pages, elements, and conditions
 - Local page monitoring with desktop and audio notifications
 - Optional actions for responding to matched conditions
-- A web experience for onboarding, account management, and support
+- An account-free dashboard with local rules, activity history, and backup tools
 - Release workflows for a live Chrome Web Store product
 
 I led the product strategy, workflow design, extension and web implementation, and launch.
+
+Part of **AlertWork Extensions**, alongside [Nepsis](https://github.com/dylanfox-work/nepsis) and [MiraNotes](https://github.com/dylanfox-work/miranotes).
 
 ## Repository note
 
