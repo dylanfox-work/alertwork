@@ -8,6 +8,4 @@ A Chrome extension that watches page changes and sends alerts.
 
 <p><img src="assets/preview.png" alt="AlertWork page-monitoring and alert preview" width="760"></p>
 
-This is a public product showcase. Application source code stays private.
-
 © 2026 Dylan Fox. All rights reserved.
